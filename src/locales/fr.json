@@ -1,0 +1,207 @@
+{
+  "myCustomers": {
+    "title": "Mes Clients",
+    "errorLoading": "Erreur lors du chargement des clients",
+    "errorTitle": "Erreur lors du chargement des clients",
+    "errorMessage": "Une erreur inattendue s'est produite lors du chargement de vos clients.",
+    "retry": "Réessayer",
+    "addNewCustomer": "Ajouter un nouveau client",
+    "adding": "Ajout en cours...",
+    "customersCount": "{{count}} sur {{total}} clients",
+    "viewMode": {
+      "card": "Carte",
+      "list": "Liste"
+    },
+    "filters": {
+      "search": "Rechercher",
+      "searchPlaceholder": "Nom, e-mail ou téléphone...",
+      "status": "Statut",
+      "allStatus": "Tous les statuts",
+      "updatedFrom": "Mis à jour à partir de",
+      "updatedTo": "Mis à jour jusqu'à",
+      "clear": "Effacer"
+    },
+    "emptyState": {
+      "noCustomersFound": "Aucun client trouvé",
+      "tryAdjustingFilters": "Essayez d'ajuster vos filtres",
+      "noAssignedCustomers": "Vous n'avez pas encore de clients assignés"
+    },
+    "table": {
+      "customer": "Client",
+      "country": "Pays",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "status": "Statut",
+      "treatment": "Traitement",
+      "value": "Valeur",
+      "created": "Créé",
+      "lastUpdated": "Dernière mise à jour",
+      "actions": "Actions",
+      "view": "Voir",
+      "unread": "non lu"
+    },
+    "form": {
+      "addNewCustomer": "Ajouter un nouveau client",
+      "fullName": "Nom complet",
+      "fullNameRequired": "Le nom complet est requis",
+      "email": "E-mail",
+      "emailRequired": "L'e-mail est requis",
+      "invalidEmailFormat": "Format d'e-mail invalide",
+      "phone": "Téléphone",
+      "phoneRequired": "Le téléphone est requis",
+      "country": "Pays",
+      "countryAutoDetected": "Détecté automatiquement depuis le téléphone",
+      "treatmentInterest": "Intérêt pour le traitement * (Ajouter plusieurs)",
+      "treatmentInterestRequired": "Au moins un intérêt pour le traitement est requis",
+      "treatmentPlaceholder": "Entrez le traitement et appuyez sur Entrée ou cliquez sur Ajouter",
+      "initialStatus": "Statut initial",
+      "estimatedValue": "Valeur estimée",
+      "estimatedValueMustBeNumber": "La valeur estimée doit être un nombre",
+      "add": "Ajouter",
+      "cancel": "Annuler",
+      "addCustomer": "Ajouter un client",
+      "addingCustomer": "Ajout en cours...",
+      "placeholders": {
+        "fullName": "Jean Dupont",
+        "email": "jean@exemple.fr",
+        "phone": "+33123456789",
+        "estimatedValue": "0"
+      }
+    },
+    "validation": {
+      "pleaseFixErrors": "Veuillez corriger les erreurs du formulaire",
+      "agentNotFound": "Agent introuvable",
+      "customerAddedSuccess": "Client ajouté avec succès !",
+      "failedToAddCustomer": "Échec de l'ajout du client. Veuillez réessayer."
+    }
+  },
+  "adminViews": {
+    "customerManagement": {
+      "filters": "Filtres",
+      "clearAll": "Tout effacer",
+      "unassigned": "Non assigné",
+      "allCountries": "Tous les pays",
+      "noCustomersFound": "Aucun client trouvé avec les filtres actuels.",
+      "duplicates": "Doublons",
+      "potentialDuplicatesFound": "Doublons potentiels trouvés",
+      "email": "E-mail :",
+      "phone": "Téléphone :",
+      "validation": {
+        "pleaseSelectAgent": "Veuillez sélectionner un agent",
+        "pleaseSelectAtLeastOneLead": "Veuillez sélectionner au moins un prospect",
+        "leadsExportedSuccess": "Prospects exportés avec succès",
+        "failedToExportLeads": "Échec de l'exportation des prospects",
+        "leadsAssignedSuccess": "{{count}} prospect(s) assigné(s) avec succès",
+        "newCustomerAssignment": "Nouvelle assignation de client",
+        "newCustomersAssigned": "{{count}} nouveau(x) client(s) vous a(ont) été assigné(s)"
+      },
+      "bulkAssign": {
+        "selectAgent": "Sélectionner un agent"
+      }
+    },
+    "userManagement": {
+      "editUser": "Modifier l'utilisateur",
+      "addNewUser": "Ajouter un nouvel utilisateur",
+      "updateUser": "Mettre à jour l'utilisateur",
+      "addUser": "Ajouter un utilisateur",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer {{userName}} ?",
+      "validation": {
+        "nameRequired": "Le nom est requis",
+        "emailRequired": "L'e-mail est requis",
+        "invalidEmailFormat": "Format d'e-mail invalide",
+        "passwordRequiredForNew": "Le mot de passe est requis pour les nouveaux utilisateurs",
+        "passwordsDoNotMatch": "Les mots de passe ne correspondent pas",
+        "userUpdatedSuccess": "Utilisateur mis à jour avec succès",
+        "userAddedSuccess": "Utilisateur ajouté avec succès",
+        "userDeletedSuccess": "Utilisateur supprimé avec succès"
+      },
+      "placeholders": {
+        "fullName": "Nom complet",
+        "email": "email@exemple.fr",
+        "officeLocation": "Paris",
+        "password": "Mot de passe",
+        "confirmPassword": "Confirmer le mot de passe"
+      }
+    },
+    "statusManagement": {
+      "editStage": "Modifier l'étape",
+      "addNewStage": "Ajouter une nouvelle étape",
+      "updateStage": "Mettre à jour l'étape",
+      "addStage": "Ajouter une étape",
+      "delete": "Supprimer",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer \"{{stageName}}\" ?",
+      "validation": {
+        "stageNameRequired": "Le nom de l'étape est requis",
+        "stageUpdatedSuccess": "Étape mise à jour avec succès",
+        "stageAddedSuccess": "Étape ajoutée avec succès",
+        "stageDeletedSuccess": "Étape supprimée avec succès"
+      },
+      "placeholders": {
+        "stageName": "ex. : Nouveau prospect, Contacté, etc."
+      }
+    },
+    "reports": {
+      "totalRevenue": "Revenu total",
+      "activeLeads": "Prospects actifs",
+      "conversionRate": "Taux de conversion",
+      "avgDealSize": "Taille moyenne de transaction",
+      "vsLastPeriod": "par rapport à la période précédente",
+      "stable": "Stable",
+      "pipelineStageDistribution": "Distribution des étapes du pipeline",
+      "roiAnalysisBySource": "Analyse du ROI par source",
+      "adSpend": "Dépenses publicitaires :",
+      "roi": "ROI :"
+    },
+    "accounting": {
+      "validation": {
+        "pleaseEnterValidAmount": "Veuillez entrer un montant valide",
+        "descriptionRequired": "La description est requise",
+        "dateRequired": "La date est requise",
+        "expenseAddedSuccess": "Dépense ajoutée avec succès",
+        "expensesExportedSuccess": "Dépenses exportées avec succès",
+        "failedToExportExpenses": "Échec de l'exportation des dépenses"
+      },
+      "confirmedExpenditures": "Dépenses confirmées et coûts commerciaux"
+    }
+  },
+  "agentDashboard": {
+    "thisMonthSales": "Ventes ce mois-ci",
+    "conversionRate": "Taux de conversion",
+    "avgDealSize": "Taille moyenne de transaction",
+    "activeCustomers": "Clients actifs",
+    "monthlyGoal": "Objectif mensuel",
+    "setMonthlyGoal": "Définir l'objectif mensuel",
+    "monthlyGoalPlaceholder": "Objectif mensuel (€)",
+    "enterMonthlyGoal": "Entrez l'objectif mensuel",
+    "currentGoal": "Objectif actuel :",
+    "saveGoal": "Enregistrer l'objectif",
+    "cancel": "Annuler",
+    "monthlyGoalUpdatedSuccess": "Objectif mensuel mis à jour avec succès !",
+    "pleaseEnterValidGoalAmount": "Veuillez entrer un montant d'objectif valide",
+    "monthlySalesTrend": "Tendance des ventes mensuelles",
+    "stageDistribution": "Distribution des étapes",
+    "weeklyPerformance": "Performance hebdomadaire",
+    "todaysTasks": "Tâches d'aujourd'hui",
+    "followUpNeeded": "Suivi nécessaire",
+    "noTasksForToday": "Aucune tâche pour aujourd'hui",
+    "followUpRequired": "Suivi requis",
+    "lastUpdated": "Dernière mise à jour :",
+    "noFollowUpsNeeded": "Aucun suivi nécessaire",
+    "upcomingOperations": "Opérations à venir",
+    "dateTBD": "Date à déterminer",
+    "noUpcomingOperations": "Aucune opération à venir",
+    "pendingPayments": "Paiements en attente",
+    "noPendingPayments": "Aucun paiement en attente",
+    "upcomingAppointments": "Rendez-vous à venir",
+    "noAppointmentsScheduled": "Aucun rendez-vous programmé",
+    "recentlyUpdated": "Récemment mis à jour",
+    "updated": "Mis à jour",
+    "noRecentUpdates": "Aucune mise à jour récente",
+    "recentlyAdded": "Récemment ajouté",
+    "added": "Ajouté",
+    "noNewLeads": "Aucun nouveau prospect",
+    "recentInteractions": "Interactions récentes",
+    "noRecentInteractions": "Aucune interaction récente"
+  }
+}
+

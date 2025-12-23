@@ -1,0 +1,207 @@
+{
+  "myCustomers": {
+    "title": "Мои клиенты",
+    "errorLoading": "Ошибка при загрузке клиентов",
+    "errorTitle": "Ошибка при загрузке клиентов",
+    "errorMessage": "Произошла неожиданная ошибка при загрузке ваших клиентов.",
+    "retry": "Повторить",
+    "addNewCustomer": "Добавить нового клиента",
+    "adding": "Добавление...",
+    "customersCount": "{{count}} из {{total}} клиентов",
+    "viewMode": {
+      "card": "Карточка",
+      "list": "Список"
+    },
+    "filters": {
+      "search": "Поиск",
+      "searchPlaceholder": "Имя, email или телефон...",
+      "status": "Статус",
+      "allStatus": "Все статусы",
+      "updatedFrom": "Обновлено с",
+      "updatedTo": "Обновлено до",
+      "clear": "Очистить"
+    },
+    "emptyState": {
+      "noCustomersFound": "Клиенты не найдены",
+      "tryAdjustingFilters": "Попробуйте настроить фильтры",
+      "noAssignedCustomers": "У вас пока нет назначенных клиентов"
+    },
+    "table": {
+      "customer": "Клиент",
+      "country": "Страна",
+      "email": "Email",
+      "phone": "Телефон",
+      "status": "Статус",
+      "treatment": "Лечение",
+      "value": "Значение",
+      "created": "Создано",
+      "lastUpdated": "Последнее обновление",
+      "actions": "Действия",
+      "view": "Просмотр",
+      "unread": "непрочитано"
+    },
+    "form": {
+      "addNewCustomer": "Добавить нового клиента",
+      "fullName": "Полное имя",
+      "fullNameRequired": "Полное имя обязательно",
+      "email": "Email",
+      "emailRequired": "Email обязателен",
+      "invalidEmailFormat": "Неверный формат email",
+      "phone": "Телефон",
+      "phoneRequired": "Телефон обязателен",
+      "country": "Страна",
+      "countryAutoDetected": "Автоматически определено по телефону",
+      "treatmentInterest": "Интерес к лечению * (Добавить несколько)",
+      "treatmentInterestRequired": "Требуется хотя бы один интерес к лечению",
+      "treatmentPlaceholder": "Введите лечение и нажмите Enter или нажмите Добавить",
+      "initialStatus": "Начальный статус",
+      "estimatedValue": "Оценочная стоимость",
+      "estimatedValueMustBeNumber": "Оценочная стоимость должна быть числом",
+      "add": "Добавить",
+      "cancel": "Отмена",
+      "addCustomer": "Добавить клиента",
+      "addingCustomer": "Добавление...",
+      "placeholders": {
+        "fullName": "Иван Иванов",
+        "email": "ivan@пример.ru",
+        "phone": "+79123456789",
+        "estimatedValue": "0"
+      }
+    },
+    "validation": {
+      "pleaseFixErrors": "Пожалуйста, исправьте ошибки формы",
+      "agentNotFound": "Агент не найден",
+      "customerAddedSuccess": "Клиент успешно добавлен!",
+      "failedToAddCustomer": "Не удалось добавить клиента. Пожалуйста, попробуйте снова."
+    }
+  },
+  "adminViews": {
+    "customerManagement": {
+      "filters": "Фильтры",
+      "clearAll": "Очистить все",
+      "unassigned": "Не назначено",
+      "allCountries": "Все страны",
+      "noCustomersFound": "Клиенты с текущими фильтрами не найдены.",
+      "duplicates": "Дубликаты",
+      "potentialDuplicatesFound": "Найдены потенциальные дубликаты",
+      "email": "Email:",
+      "phone": "Телефон:",
+      "validation": {
+        "pleaseSelectAgent": "Пожалуйста, выберите агента",
+        "pleaseSelectAtLeastOneLead": "Пожалуйста, выберите хотя бы один лид",
+        "leadsExportedSuccess": "Лиды успешно экспортированы",
+        "failedToExportLeads": "Не удалось экспортировать лиды",
+        "leadsAssignedSuccess": "{{count}} лид(ов) успешно назначено",
+        "newCustomerAssignment": "Новое назначение клиента",
+        "newCustomersAssigned": "{{count}} новый(ых) клиент(ов) назначен(ы) вам"
+      },
+      "bulkAssign": {
+        "selectAgent": "Выбрать агента"
+      }
+    },
+    "userManagement": {
+      "editUser": "Редактировать пользователя",
+      "addNewUser": "Добавить нового пользователя",
+      "updateUser": "Обновить пользователя",
+      "addUser": "Добавить пользователя",
+      "deleteConfirm": "Вы уверены, что хотите удалить {{userName}}?",
+      "validation": {
+        "nameRequired": "Имя обязательно",
+        "emailRequired": "Email обязателен",
+        "invalidEmailFormat": "Неверный формат email",
+        "passwordRequiredForNew": "Пароль обязателен для новых пользователей",
+        "passwordsDoNotMatch": "Пароли не совпадают",
+        "userUpdatedSuccess": "Пользователь успешно обновлен",
+        "userAddedSuccess": "Пользователь успешно добавлен",
+        "userDeletedSuccess": "Пользователь успешно удален"
+      },
+      "placeholders": {
+        "fullName": "Полное имя",
+        "email": "email@пример.ru",
+        "officeLocation": "Москва",
+        "password": "Пароль",
+        "confirmPassword": "Подтвердите пароль"
+      }
+    },
+    "statusManagement": {
+      "editStage": "Редактировать этап",
+      "addNewStage": "Добавить новый этап",
+      "updateStage": "Обновить этап",
+      "addStage": "Добавить этап",
+      "delete": "Удалить",
+      "deleteConfirm": "Вы уверены, что хотите удалить \"{{stageName}}\"?",
+      "validation": {
+        "stageNameRequired": "Название этапа обязательно",
+        "stageUpdatedSuccess": "Этап успешно обновлен",
+        "stageAddedSuccess": "Этап успешно добавлен",
+        "stageDeletedSuccess": "Этап успешно удален"
+      },
+      "placeholders": {
+        "stageName": "напр., Новый лид, Связались, и т.д."
+      }
+    },
+    "reports": {
+      "totalRevenue": "Общий доход",
+      "activeLeads": "Активные лиды",
+      "conversionRate": "Коэффициент конверсии",
+      "avgDealSize": "Средний размер сделки",
+      "vsLastPeriod": "по сравнению с предыдущим периодом",
+      "stable": "Стабильно",
+      "pipelineStageDistribution": "Распределение этапов воронки",
+      "roiAnalysisBySource": "Анализ ROI по источнику",
+      "adSpend": "Расходы на рекламу:",
+      "roi": "ROI:"
+    },
+    "accounting": {
+      "validation": {
+        "pleaseEnterValidAmount": "Пожалуйста, введите действительную сумму",
+        "descriptionRequired": "Описание обязательно",
+        "dateRequired": "Дата обязательна",
+        "expenseAddedSuccess": "Расход успешно добавлен",
+        "expensesExportedSuccess": "Расходы успешно экспортированы",
+        "failedToExportExpenses": "Не удалось экспортировать расходы"
+      },
+      "confirmedExpenditures": "Подтвержденные расходы и деловые расходы"
+    }
+  },
+  "agentDashboard": {
+    "thisMonthSales": "Продажи этого месяца",
+    "conversionRate": "Коэффициент конверсии",
+    "avgDealSize": "Средний размер сделки",
+    "activeCustomers": "Активные клиенты",
+    "monthlyGoal": "Месячная цель",
+    "setMonthlyGoal": "Установить месячную цель",
+    "monthlyGoalPlaceholder": "Месячная цель (€)",
+    "enterMonthlyGoal": "Введите месячную цель",
+    "currentGoal": "Текущая цель:",
+    "saveGoal": "Сохранить цель",
+    "cancel": "Отмена",
+    "monthlyGoalUpdatedSuccess": "Месячная цель успешно обновлена!",
+    "pleaseEnterValidGoalAmount": "Пожалуйста, введите действительную сумму цели",
+    "monthlySalesTrend": "Месячный тренд продаж",
+    "stageDistribution": "Распределение этапов",
+    "weeklyPerformance": "Еженедельная производительность",
+    "todaysTasks": "Задачи на сегодня",
+    "followUpNeeded": "Требуется последующее действие",
+    "noTasksForToday": "Нет задач на сегодня",
+    "followUpRequired": "Требуется последующее действие",
+    "lastUpdated": "Последнее обновление:",
+    "noFollowUpsNeeded": "Последующие действия не требуются",
+    "upcomingOperations": "Предстоящие операции",
+    "dateTBD": "Дата будет определена",
+    "noUpcomingOperations": "Нет предстоящих операций",
+    "pendingPayments": "Ожидающие платежи",
+    "noPendingPayments": "Нет ожидающих платежей",
+    "upcomingAppointments": "Предстоящие встречи",
+    "noAppointmentsScheduled": "Встречи не запланированы",
+    "recentlyUpdated": "Недавно обновлено",
+    "updated": "Обновлено",
+    "noRecentUpdates": "Нет недавних обновлений",
+    "recentlyAdded": "Недавно добавлено",
+    "added": "Добавлено",
+    "noNewLeads": "Нет новых лидов",
+    "recentInteractions": "Недавние взаимодействия",
+    "noRecentInteractions": "Нет недавних взаимодействий"
+  }
+}
+

@@ -1,0 +1,207 @@
+{
+  "myCustomers": {
+    "title": "Meine Kunden",
+    "errorLoading": "Fehler beim Laden der Kunden",
+    "errorTitle": "Fehler beim Laden der Kunden",
+    "errorMessage": "Beim Laden Ihrer Kunden ist ein unerwarteter Fehler aufgetreten.",
+    "retry": "Wiederholen",
+    "addNewCustomer": "Neuen Kunden hinzufügen",
+    "adding": "Hinzufügen...",
+    "customersCount": "{{count}} von {{total}} Kunden",
+    "viewMode": {
+      "card": "Karte",
+      "list": "Liste"
+    },
+    "filters": {
+      "search": "Suchen",
+      "searchPlaceholder": "Name, E-Mail oder Telefon...",
+      "status": "Status",
+      "allStatus": "Alle Status",
+      "updatedFrom": "Aktualisiert ab",
+      "updatedTo": "Aktualisiert bis",
+      "clear": "Löschen"
+    },
+    "emptyState": {
+      "noCustomersFound": "Keine Kunden gefunden",
+      "tryAdjustingFilters": "Versuchen Sie, Ihre Filter anzupassen",
+      "noAssignedCustomers": "Sie haben noch keine zugewiesenen Kunden"
+    },
+    "table": {
+      "customer": "Kunde",
+      "country": "Land",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "status": "Status",
+      "treatment": "Behandlung",
+      "value": "Wert",
+      "created": "Erstellt",
+      "lastUpdated": "Zuletzt aktualisiert",
+      "actions": "Aktionen",
+      "view": "Anzeigen",
+      "unread": "ungelesen"
+    },
+    "form": {
+      "addNewCustomer": "Neuen Kunden hinzufügen",
+      "fullName": "Vollständiger Name",
+      "fullNameRequired": "Vollständiger Name ist erforderlich",
+      "email": "E-Mail",
+      "emailRequired": "E-Mail ist erforderlich",
+      "invalidEmailFormat": "Ungültiges E-Mail-Format",
+      "phone": "Telefon",
+      "phoneRequired": "Telefon ist erforderlich",
+      "country": "Land",
+      "countryAutoDetected": "Automatisch vom Telefon erkannt",
+      "treatmentInterest": "Behandlungsinteresse * (Mehrere hinzufügen)",
+      "treatmentInterestRequired": "Mindestens ein Behandlungsinteresse ist erforderlich",
+      "treatmentPlaceholder": "Behandlung eingeben und Enter drücken oder Hinzufügen klicken",
+      "initialStatus": "Anfangsstatus",
+      "estimatedValue": "Geschätzter Wert",
+      "estimatedValueMustBeNumber": "Geschätzter Wert muss eine Zahl sein",
+      "add": "Hinzufügen",
+      "cancel": "Abbrechen",
+      "addCustomer": "Kunde hinzufügen",
+      "addingCustomer": "Hinzufügen...",
+      "placeholders": {
+        "fullName": "Max Mustermann",
+        "email": "max@beispiel.de",
+        "phone": "+491234567890",
+        "estimatedValue": "0"
+      }
+    },
+    "validation": {
+      "pleaseFixErrors": "Bitte beheben Sie die Formularfehler",
+      "agentNotFound": "Agent nicht gefunden",
+      "customerAddedSuccess": "Kunde erfolgreich hinzugefügt!",
+      "failedToAddCustomer": "Kunde konnte nicht hinzugefügt werden. Bitte versuchen Sie es erneut."
+    }
+  },
+  "adminViews": {
+    "customerManagement": {
+      "filters": "Filter",
+      "clearAll": "Alle löschen",
+      "unassigned": "Nicht zugewiesen",
+      "allCountries": "Alle Länder",
+      "noCustomersFound": "Keine Kunden mit aktuellen Filtern gefunden.",
+      "duplicates": "Duplikate",
+      "potentialDuplicatesFound": "Potenzielle Duplikate gefunden",
+      "email": "E-Mail:",
+      "phone": "Telefon:",
+      "validation": {
+        "pleaseSelectAgent": "Bitte wählen Sie einen Agenten aus",
+        "pleaseSelectAtLeastOneLead": "Bitte wählen Sie mindestens einen Lead aus",
+        "leadsExportedSuccess": "Leads erfolgreich exportiert",
+        "failedToExportLeads": "Leads konnten nicht exportiert werden",
+        "leadsAssignedSuccess": "{{count}} Lead(s) erfolgreich zugewiesen",
+        "newCustomerAssignment": "Neue Kundenzuweisung",
+        "newCustomersAssigned": "{{count}} neue(r) Kunde(n) wurde(n) Ihnen zugewiesen"
+      },
+      "bulkAssign": {
+        "selectAgent": "Agent auswählen"
+      }
+    },
+    "userManagement": {
+      "editUser": "Benutzer bearbeiten",
+      "addNewUser": "Neuen Benutzer hinzufügen",
+      "updateUser": "Benutzer aktualisieren",
+      "addUser": "Benutzer hinzufügen",
+      "deleteConfirm": "Möchten Sie {{userName}} wirklich löschen?",
+      "validation": {
+        "nameRequired": "Name ist erforderlich",
+        "emailRequired": "E-Mail ist erforderlich",
+        "invalidEmailFormat": "Ungültiges E-Mail-Format",
+        "passwordRequiredForNew": "Passwort ist für neue Benutzer erforderlich",
+        "passwordsDoNotMatch": "Passwörter stimmen nicht überein",
+        "userUpdatedSuccess": "Benutzer erfolgreich aktualisiert",
+        "userAddedSuccess": "Benutzer erfolgreich hinzugefügt",
+        "userDeletedSuccess": "Benutzer erfolgreich gelöscht"
+      },
+      "placeholders": {
+        "fullName": "Vollständiger Name",
+        "email": "email@beispiel.de",
+        "officeLocation": "Berlin",
+        "password": "Passwort",
+        "confirmPassword": "Passwort bestätigen"
+      }
+    },
+    "statusManagement": {
+      "editStage": "Phase bearbeiten",
+      "addNewStage": "Neue Phase hinzufügen",
+      "updateStage": "Phase aktualisieren",
+      "addStage": "Phase hinzufügen",
+      "delete": "Löschen",
+      "deleteConfirm": "Möchten Sie \"{{stageName}}\" wirklich löschen?",
+      "validation": {
+        "stageNameRequired": "Phasenname ist erforderlich",
+        "stageUpdatedSuccess": "Phase erfolgreich aktualisiert",
+        "stageAddedSuccess": "Phase erfolgreich hinzugefügt",
+        "stageDeletedSuccess": "Phase erfolgreich gelöscht"
+      },
+      "placeholders": {
+        "stageName": "z.B. Neuer Lead, Kontaktiert, usw."
+      }
+    },
+    "reports": {
+      "totalRevenue": "Gesamtumsatz",
+      "activeLeads": "Aktive Leads",
+      "conversionRate": "Konversionsrate",
+      "avgDealSize": "Durchschnittliche Transaktionsgröße",
+      "vsLastPeriod": "im Vergleich zur Vorperiode",
+      "stable": "Stabil",
+      "pipelineStageDistribution": "Pipeline-Phasenverteilung",
+      "roiAnalysisBySource": "ROI-Analyse nach Quelle",
+      "adSpend": "Werbeausgaben:",
+      "roi": "ROI:"
+    },
+    "accounting": {
+      "validation": {
+        "pleaseEnterValidAmount": "Bitte geben Sie einen gültigen Betrag ein",
+        "descriptionRequired": "Beschreibung ist erforderlich",
+        "dateRequired": "Datum ist erforderlich",
+        "expenseAddedSuccess": "Ausgabe erfolgreich hinzugefügt",
+        "expensesExportedSuccess": "Ausgaben erfolgreich exportiert",
+        "failedToExportExpenses": "Ausgaben konnten nicht exportiert werden"
+      },
+      "confirmedExpenditures": "Bestätigte Ausgaben und Geschäftskosten"
+    }
+  },
+  "agentDashboard": {
+    "thisMonthSales": "Verkäufe diesen Monat",
+    "conversionRate": "Konversionsrate",
+    "avgDealSize": "Durchschnittliche Transaktionsgröße",
+    "activeCustomers": "Aktive Kunden",
+    "monthlyGoal": "Monatsziel",
+    "setMonthlyGoal": "Monatsziel festlegen",
+    "monthlyGoalPlaceholder": "Monatsziel (€)",
+    "enterMonthlyGoal": "Monatsziel eingeben",
+    "currentGoal": "Aktuelles Ziel:",
+    "saveGoal": "Ziel speichern",
+    "cancel": "Abbrechen",
+    "monthlyGoalUpdatedSuccess": "Monatsziel erfolgreich aktualisiert!",
+    "pleaseEnterValidGoalAmount": "Bitte geben Sie einen gültigen Zielbetrag ein",
+    "monthlySalesTrend": "Monatlicher Verkaufstrend",
+    "stageDistribution": "Phasenverteilung",
+    "weeklyPerformance": "Wöchentliche Leistung",
+    "todaysTasks": "Heutige Aufgaben",
+    "followUpNeeded": "Nachfassung erforderlich",
+    "noTasksForToday": "Keine Aufgaben für heute",
+    "followUpRequired": "Nachfassung erforderlich",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "noFollowUpsNeeded": "Keine Nachfassung erforderlich",
+    "upcomingOperations": "Bevorstehende Operationen",
+    "dateTBD": "Datum noch offen",
+    "noUpcomingOperations": "Keine bevorstehenden Operationen",
+    "pendingPayments": "Ausstehende Zahlungen",
+    "noPendingPayments": "Keine ausstehenden Zahlungen",
+    "upcomingAppointments": "Bevorstehende Termine",
+    "noAppointmentsScheduled": "Keine Termine geplant",
+    "recentlyUpdated": "Kürzlich aktualisiert",
+    "updated": "Aktualisiert",
+    "noRecentUpdates": "Keine kürzlichen Aktualisierungen",
+    "recentlyAdded": "Kürzlich hinzugefügt",
+    "added": "Hinzugefügt",
+    "noNewLeads": "Keine neuen Leads",
+    "recentInteractions": "Kürzliche Interaktionen",
+    "noRecentInteractions": "Keine kürzlichen Interaktionen"
+  }
+}
+

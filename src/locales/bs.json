@@ -1,0 +1,207 @@
+{
+  "myCustomers": {
+    "title": "Moji Klijenti",
+    "errorLoading": "Greška pri učitavanju klijenata",
+    "errorTitle": "Greška pri učitavanju klijenata",
+    "errorMessage": "Došlo je do neočekivane greške pri učitavanju vaših klijenata.",
+    "retry": "Pokušaj ponovo",
+    "addNewCustomer": "Dodaj novog klijenta",
+    "adding": "Dodavanje...",
+    "customersCount": "{{count}} od {{total}} klijenata",
+    "viewMode": {
+      "card": "Kartica",
+      "list": "Lista"
+    },
+    "filters": {
+      "search": "Pretraži",
+      "searchPlaceholder": "Ime, email ili telefon...",
+      "status": "Status",
+      "allStatus": "Svi statusi",
+      "updatedFrom": "Ažurirano od",
+      "updatedTo": "Ažurirano do",
+      "clear": "Očisti"
+    },
+    "emptyState": {
+      "noCustomersFound": "Nisu pronađeni klijenti",
+      "tryAdjustingFilters": "Pokušajte prilagoditi svoje filtere",
+      "noAssignedCustomers": "Još nemate dodijeljenih klijenata"
+    },
+    "table": {
+      "customer": "Klijent",
+      "country": "Zemlja",
+      "email": "Email",
+      "phone": "Telefon",
+      "status": "Status",
+      "treatment": "Tretman",
+      "value": "Vrijednost",
+      "created": "Kreirano",
+      "lastUpdated": "Posljednje ažuriranje",
+      "actions": "Akcije",
+      "view": "Pregled",
+      "unread": "nepročitano"
+    },
+    "form": {
+      "addNewCustomer": "Dodaj novog klijenta",
+      "fullName": "Puno ime",
+      "fullNameRequired": "Puno ime je obavezno",
+      "email": "Email",
+      "emailRequired": "Email je obavezan",
+      "invalidEmailFormat": "Nevažeći format emaila",
+      "phone": "Telefon",
+      "phoneRequired": "Telefon je obavezan",
+      "country": "Zemlja",
+      "countryAutoDetected": "Automatski detektovano iz telefona",
+      "treatmentInterest": "Interes za tretman * (Dodaj više)",
+      "treatmentInterestRequired": "Potreban je najmanje jedan interes za tretman",
+      "treatmentPlaceholder": "Unesite tretman i pritisnite Enter ili kliknite Dodaj",
+      "initialStatus": "Početni status",
+      "estimatedValue": "Procijenjena vrijednost",
+      "estimatedValueMustBeNumber": "Procijenjena vrijednost mora biti broj",
+      "add": "Dodaj",
+      "cancel": "Otkaži",
+      "addCustomer": "Dodaj klijenta",
+      "addingCustomer": "Dodavanje...",
+      "placeholders": {
+        "fullName": "Marko Marković",
+        "email": "marko@primjer.ba",
+        "phone": "+38761123456",
+        "estimatedValue": "0"
+      }
+    },
+    "validation": {
+      "pleaseFixErrors": "Molimo ispravite greške u formi",
+      "agentNotFound": "Agent nije pronađen",
+      "customerAddedSuccess": "Klijent je uspješno dodan!",
+      "failedToAddCustomer": "Neuspješno dodavanje klijenta. Molimo pokušajte ponovo."
+    }
+  },
+  "adminViews": {
+    "customerManagement": {
+      "filters": "Filteri",
+      "clearAll": "Očisti sve",
+      "unassigned": "Nedodijeljeno",
+      "allCountries": "Sve zemlje",
+      "noCustomersFound": "Nisu pronađeni klijenti sa trenutnim filterima.",
+      "duplicates": "Duplikati",
+      "potentialDuplicatesFound": "Pronađeni potencijalni duplikati",
+      "email": "Email:",
+      "phone": "Telefon:",
+      "validation": {
+        "pleaseSelectAgent": "Molimo odaberite agenta",
+        "pleaseSelectAtLeastOneLead": "Molimo odaberite najmanje jedan lead",
+        "leadsExportedSuccess": "Leads su uspješno izvezeni",
+        "failedToExportLeads": "Neuspješan izvoz leads",
+        "leadsAssignedSuccess": "{{count}} lead(ova) uspješno dodijeljeno",
+        "newCustomerAssignment": "Nova dodjela klijenta",
+        "newCustomersAssigned": "{{count}} novi(ih) klijent(a) vam je dodijeljeno"
+      },
+      "bulkAssign": {
+        "selectAgent": "Odaberi agenta"
+      }
+    },
+    "userManagement": {
+      "editUser": "Uredi korisnika",
+      "addNewUser": "Dodaj novog korisnika",
+      "updateUser": "Ažuriraj korisnika",
+      "addUser": "Dodaj korisnika",
+      "deleteConfirm": "Jeste li sigurni da želite obrisati {{userName}}?",
+      "validation": {
+        "nameRequired": "Ime je obavezno",
+        "emailRequired": "Email je obavezan",
+        "invalidEmailFormat": "Nevažeći format emaila",
+        "passwordRequiredForNew": "Lozinka je obavezna za nove korisnike",
+        "passwordsDoNotMatch": "Lozinke se ne podudaraju",
+        "userUpdatedSuccess": "Korisnik je uspješno ažuriran",
+        "userAddedSuccess": "Korisnik je uspješno dodan",
+        "userDeletedSuccess": "Korisnik je uspješno obrisan"
+      },
+      "placeholders": {
+        "fullName": "Puno ime",
+        "email": "email@primjer.ba",
+        "officeLocation": "Sarajevo",
+        "password": "Lozinka",
+        "confirmPassword": "Potvrdi lozinku"
+      }
+    },
+    "statusManagement": {
+      "editStage": "Uredi fazu",
+      "addNewStage": "Dodaj novu fazu",
+      "updateStage": "Ažuriraj fazu",
+      "addStage": "Dodaj fazu",
+      "delete": "Obriši",
+      "deleteConfirm": "Jeste li sigurni da želite obrisati \"{{stageName}}\"?",
+      "validation": {
+        "stageNameRequired": "Ime faze je obavezno",
+        "stageUpdatedSuccess": "Faza je uspješno ažurirana",
+        "stageAddedSuccess": "Faza je uspješno dodana",
+        "stageDeletedSuccess": "Faza je uspješno obrisana"
+      },
+      "placeholders": {
+        "stageName": "npr., Novi lead, Kontaktiran, itd."
+      }
+    },
+    "reports": {
+      "totalRevenue": "Ukupni prihod",
+      "activeLeads": "Aktivni leads",
+      "conversionRate": "Stopa konverzije",
+      "avgDealSize": "Prosječna veličina posla",
+      "vsLastPeriod": "u odnosu na prethodni period",
+      "stable": "Stabilno",
+      "pipelineStageDistribution": "Distribucija faza pipeline-a",
+      "roiAnalysisBySource": "ROI analiza po izvoru",
+      "adSpend": "Troškovi oglašavanja:",
+      "roi": "ROI:"
+    },
+    "accounting": {
+      "validation": {
+        "pleaseEnterValidAmount": "Molimo unesite važeći iznos",
+        "descriptionRequired": "Opis je obavezan",
+        "dateRequired": "Datum je obavezan",
+        "expenseAddedSuccess": "Trošak je uspješno dodan",
+        "expensesExportedSuccess": "Troškovi su uspješno izvezeni",
+        "failedToExportExpenses": "Neuspješan izvoz troškova"
+      },
+      "confirmedExpenditures": "Potvrđeni troškovi i poslovni troškovi"
+    }
+  },
+  "agentDashboard": {
+    "thisMonthSales": "Prodaja ovog mjeseca",
+    "conversionRate": "Stopa konverzije",
+    "avgDealSize": "Prosječna veličina posla",
+    "activeCustomers": "Aktivni klijenti",
+    "monthlyGoal": "Mjesečni cilj",
+    "setMonthlyGoal": "Postavi mjesečni cilj",
+    "monthlyGoalPlaceholder": "Mjesečni cilj (€)",
+    "enterMonthlyGoal": "Unesite mjesečni cilj",
+    "currentGoal": "Trenutni cilj:",
+    "saveGoal": "Spremi cilj",
+    "cancel": "Otkaži",
+    "monthlyGoalUpdatedSuccess": "Mjesečni cilj je uspješno ažuriran!",
+    "pleaseEnterValidGoalAmount": "Molimo unesite važeći iznos cilja",
+    "monthlySalesTrend": "Mjesečni trend prodaje",
+    "stageDistribution": "Distribucija faza",
+    "weeklyPerformance": "Sedmična performansa",
+    "todaysTasks": "Današnji zadaci",
+    "followUpNeeded": "Potrebno praćenje",
+    "noTasksForToday": "Nema zadataka za danas",
+    "followUpRequired": "Potrebno praćenje",
+    "lastUpdated": "Posljednje ažuriranje:",
+    "noFollowUpsNeeded": "Nije potrebno praćenje",
+    "upcomingOperations": "Nadolazeće operacije",
+    "dateTBD": "Datum će biti određen",
+    "noUpcomingOperations": "Nema nadolazećih operacija",
+    "pendingPayments": "Čekajuća plaćanja",
+    "noPendingPayments": "Nema čekajućih plaćanja",
+    "upcomingAppointments": "Nadolazeći termini",
+    "noAppointmentsScheduled": "Nema zakazanih termina",
+    "recentlyUpdated": "Nedavno ažurirano",
+    "updated": "Ažurirano",
+    "noRecentUpdates": "Nema nedavnih ažuriranja",
+    "recentlyAdded": "Nedavno dodano",
+    "added": "Dodano",
+    "noNewLeads": "Nema novih leads",
+    "recentInteractions": "Nedavne interakcije",
+    "noRecentInteractions": "Nema nedavnih interakcija"
+  }
+}
+

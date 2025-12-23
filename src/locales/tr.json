@@ -1,0 +1,207 @@
+{
+  "myCustomers": {
+    "title": "Müşterilerim",
+    "errorLoading": "Müşteriler yüklenirken hata oluştu",
+    "errorTitle": "Müşteriler Yüklenirken Hata",
+    "errorMessage": "Müşterileriniz yüklenirken beklenmeyen bir hata oluştu.",
+    "retry": "Tekrar Dene",
+    "addNewCustomer": "Yeni Müşteri Ekle",
+    "adding": "Ekleniyor...",
+    "customersCount": "{{total}} müşteriden {{count}} tanesi",
+    "viewMode": {
+      "card": "Kart",
+      "list": "Liste"
+    },
+    "filters": {
+      "search": "Ara",
+      "searchPlaceholder": "İsim, e-posta veya telefon...",
+      "status": "Durum",
+      "allStatus": "Tüm Durumlar",
+      "updatedFrom": "Güncellenme Başlangıcı",
+      "updatedTo": "Güncellenme Bitişi",
+      "clear": "Temizle"
+    },
+    "emptyState": {
+      "noCustomersFound": "Müşteri Bulunamadı",
+      "tryAdjustingFilters": "Filtrelerinizi ayarlamayı deneyin",
+      "noAssignedCustomers": "Henüz size atanmış müşteri bulunmuyor"
+    },
+    "table": {
+      "customer": "Müşteri",
+      "country": "Ülke",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "status": "Durum",
+      "treatment": "Tedavi",
+      "value": "Değer",
+      "created": "Oluşturulma",
+      "lastUpdated": "Son Güncelleme",
+      "actions": "İşlemler",
+      "view": "Görüntüle",
+      "unread": "okunmamış"
+    },
+    "form": {
+      "addNewCustomer": "Yeni Müşteri Ekle",
+      "fullName": "Ad Soyad",
+      "fullNameRequired": "Ad soyad gereklidir",
+      "email": "E-posta",
+      "emailRequired": "E-posta gereklidir",
+      "invalidEmailFormat": "Geçersiz e-posta formatı",
+      "phone": "Telefon",
+      "phoneRequired": "Telefon gereklidir",
+      "country": "Ülke",
+      "countryAutoDetected": "Telefondan otomatik tespit edildi",
+      "treatmentInterest": "Tedavi İlgisi * (Birden fazla ekleyin)",
+      "treatmentInterestRequired": "En az bir tedavi ilgisi gereklidir",
+      "treatmentPlaceholder": "Tedavi girin ve Enter'a basın veya Ekle'ye tıklayın",
+      "initialStatus": "Başlangıç Durumu",
+      "estimatedValue": "Tahmini Değer",
+      "estimatedValueMustBeNumber": "Tahmini değer bir sayı olmalıdır",
+      "add": "Ekle",
+      "cancel": "İptal",
+      "addCustomer": "Müşteri Ekle",
+      "addingCustomer": "Ekleniyor...",
+      "placeholders": {
+        "fullName": "Ahmet Yılmaz",
+        "email": "ahmet@ornek.com",
+        "phone": "+905551234567",
+        "estimatedValue": "0"
+      }
+    },
+    "validation": {
+      "pleaseFixErrors": "Lütfen form hatalarını düzeltin",
+      "agentNotFound": "Acente bulunamadı",
+      "customerAddedSuccess": "Müşteri başarıyla eklendi!",
+      "failedToAddCustomer": "Müşteri eklenemedi. Lütfen tekrar deneyin."
+    }
+  },
+  "adminViews": {
+    "customerManagement": {
+      "filters": "Filtreler",
+      "clearAll": "Tümünü Temizle",
+      "unassigned": "Atanmamış",
+      "allCountries": "Tüm Ülkeler",
+      "noCustomersFound": "Mevcut filtrelerle müşteri bulunamadı.",
+      "duplicates": "Tekrarlar",
+      "potentialDuplicatesFound": "Potansiyel Tekrarlar Bulundu",
+      "email": "E-posta:",
+      "phone": "Telefon:",
+      "validation": {
+        "pleaseSelectAgent": "Lütfen bir acente seçin",
+        "pleaseSelectAtLeastOneLead": "Lütfen en az bir fırsat seçin",
+        "leadsExportedSuccess": "Fırsatlar başarıyla dışa aktarıldı",
+        "failedToExportLeads": "Fırsatlar dışa aktarılamadı",
+        "leadsAssignedSuccess": "{{count}} fırsat başarıyla atandı",
+        "newCustomerAssignment": "Yeni Müşteri Ataması",
+        "newCustomersAssigned": "{{count}} yeni müşteri size atandı"
+      },
+      "bulkAssign": {
+        "selectAgent": "Acente Seç"
+      }
+    },
+    "userManagement": {
+      "editUser": "Kullanıcı Düzenle",
+      "addNewUser": "Yeni Kullanıcı Ekle",
+      "updateUser": "Kullanıcıyı Güncelle",
+      "addUser": "Kullanıcı Ekle",
+      "deleteConfirm": "{{userName}} kullanıcısını silmek istediğinizden emin misiniz?",
+      "validation": {
+        "nameRequired": "İsim gereklidir",
+        "emailRequired": "E-posta gereklidir",
+        "invalidEmailFormat": "Geçersiz e-posta formatı",
+        "passwordRequiredForNew": "Yeni kullanıcılar için şifre gereklidir",
+        "passwordsDoNotMatch": "Şifreler eşleşmiyor",
+        "userUpdatedSuccess": "Kullanıcı başarıyla güncellendi",
+        "userAddedSuccess": "Kullanıcı başarıyla eklendi",
+        "userDeletedSuccess": "Kullanıcı başarıyla silindi"
+      },
+      "placeholders": {
+        "fullName": "Ad Soyad",
+        "email": "email@ornek.com",
+        "officeLocation": "İstanbul",
+        "password": "Şifre",
+        "confirmPassword": "Şifreyi Onayla"
+      }
+    },
+    "statusManagement": {
+      "editStage": "Aşama Düzenle",
+      "addNewStage": "Yeni Aşama Ekle",
+      "updateStage": "Aşamayı Güncelle",
+      "addStage": "Aşama Ekle",
+      "delete": "Sil",
+      "deleteConfirm": "\"{{stageName}}\" aşamasını silmek istediğinizden emin misiniz?",
+      "validation": {
+        "stageNameRequired": "Aşama adı gereklidir",
+        "stageUpdatedSuccess": "Aşama başarıyla güncellendi",
+        "stageAddedSuccess": "Aşama başarıyla eklendi",
+        "stageDeletedSuccess": "Aşama başarıyla silindi"
+      },
+      "placeholders": {
+        "stageName": "örn., Yeni Fırsat, İletişime Geçildi, vb."
+      }
+    },
+    "reports": {
+      "totalRevenue": "Toplam Gelir",
+      "activeLeads": "Aktif Fırsatlar",
+      "conversionRate": "Dönüşüm Oranı",
+      "avgDealSize": "Ortalama İşlem Büyüklüğü",
+      "vsLastPeriod": "geçen döneme göre",
+      "stable": "Sabit",
+      "pipelineStageDistribution": "Huni Aşama Dağılımı",
+      "roiAnalysisBySource": "Kaynağa Göre ROI Analizi",
+      "adSpend": "Reklam Harcaması:",
+      "roi": "ROI:"
+    },
+    "accounting": {
+      "validation": {
+        "pleaseEnterValidAmount": "Lütfen geçerli bir tutar girin",
+        "descriptionRequired": "Açıklama gereklidir",
+        "dateRequired": "Tarih gereklidir",
+        "expenseAddedSuccess": "Gider başarıyla eklendi",
+        "expensesExportedSuccess": "Giderler başarıyla dışa aktarıldı",
+        "failedToExportExpenses": "Giderler dışa aktarılamadı"
+      },
+      "confirmedExpenditures": "Onaylanmış harcamalar ve iş maliyetleri"
+    }
+  },
+  "agentDashboard": {
+    "thisMonthSales": "Bu Ay Satışlar",
+    "conversionRate": "Dönüşüm Oranı",
+    "avgDealSize": "Ortalama İşlem Büyüklüğü",
+    "activeCustomers": "Aktif Müşteriler",
+    "monthlyGoal": "Aylık Hedef",
+    "setMonthlyGoal": "Aylık Hedef Belirle",
+    "monthlyGoalPlaceholder": "Aylık Hedef (€)",
+    "enterMonthlyGoal": "Aylık hedef girin",
+    "currentGoal": "Mevcut hedef:",
+    "saveGoal": "Hedefi Kaydet",
+    "cancel": "İptal",
+    "monthlyGoalUpdatedSuccess": "Aylık hedef başarıyla güncellendi!",
+    "pleaseEnterValidGoalAmount": "Lütfen geçerli bir hedef tutarı girin",
+    "monthlySalesTrend": "Aylık Satış Trendi",
+    "stageDistribution": "Aşama Dağılımı",
+    "weeklyPerformance": "Haftalık Performans",
+    "todaysTasks": "Bugünün Görevleri",
+    "followUpNeeded": "Takip gerekli",
+    "noTasksForToday": "Bugün için görev yok",
+    "followUpRequired": "Takip Gerekli",
+    "lastUpdated": "Son güncelleme:",
+    "noFollowUpsNeeded": "Takip gerekmiyor",
+    "upcomingOperations": "Yaklaşan Operasyonlar",
+    "dateTBD": "Tarih Belirlenecek",
+    "noUpcomingOperations": "Yaklaşan operasyon yok",
+    "pendingPayments": "Bekleyen Ödemeler",
+    "noPendingPayments": "Bekleyen ödeme yok",
+    "upcomingAppointments": "Yaklaşan Randevular",
+    "noAppointmentsScheduled": "Randevu planlanmadı",
+    "recentlyUpdated": "Son Güncellenenler",
+    "updated": "Güncellendi",
+    "noRecentUpdates": "Son güncelleme yok",
+    "recentlyAdded": "Son Eklenenler",
+    "added": "Eklendi",
+    "noNewLeads": "Yeni fırsat yok",
+    "recentInteractions": "Son Etkileşimler",
+    "noRecentInteractions": "Son etkileşim yok"
+  }
+}
+

@@ -1,0 +1,207 @@
+{
+  "myCustomers": {
+    "title": "My Customers",
+    "errorLoading": "Error loading customers",
+    "errorTitle": "Error Loading Customers",
+    "errorMessage": "An unexpected error occurred while loading your customers.",
+    "retry": "Retry",
+    "addNewCustomer": "Add New Customer",
+    "adding": "Adding...",
+    "customersCount": "{{count}} of {{total}} customers",
+    "viewMode": {
+      "card": "Card",
+      "list": "List"
+    },
+    "filters": {
+      "search": "Search",
+      "searchPlaceholder": "Name, email, or phone...",
+      "status": "Status",
+      "allStatus": "All Status",
+      "updatedFrom": "Updated From",
+      "updatedTo": "Updated To",
+      "clear": "Clear"
+    },
+    "emptyState": {
+      "noCustomersFound": "No Customers Found",
+      "tryAdjustingFilters": "Try adjusting your filters",
+      "noAssignedCustomers": "You don't have any assigned customers yet"
+    },
+    "table": {
+      "customer": "Customer",
+      "country": "Country",
+      "email": "Email",
+      "phone": "Phone",
+      "status": "Status",
+      "treatment": "Treatment",
+      "value": "Value",
+      "created": "Created",
+      "lastUpdated": "Last Updated",
+      "actions": "Actions",
+      "view": "View",
+      "unread": "unread"
+    },
+    "form": {
+      "addNewCustomer": "Add New Customer",
+      "fullName": "Full Name",
+      "fullNameRequired": "Full name is required",
+      "email": "Email",
+      "emailRequired": "Email is required",
+      "invalidEmailFormat": "Invalid email format",
+      "phone": "Phone",
+      "phoneRequired": "Phone is required",
+      "country": "Country",
+      "countryAutoDetected": "Auto-detected from phone",
+      "treatmentInterest": "Treatment Interest * (Add multiple)",
+      "treatmentInterestRequired": "At least one treatment interest is required",
+      "treatmentPlaceholder": "Enter treatment and press Enter or click Add",
+      "initialStatus": "Initial Status",
+      "estimatedValue": "Estimated Value",
+      "estimatedValueMustBeNumber": "Estimated value must be a number",
+      "add": "Add",
+      "cancel": "Cancel",
+      "addCustomer": "Add Customer",
+      "addingCustomer": "Adding...",
+      "placeholders": {
+        "fullName": "John Doe",
+        "email": "john@example.com",
+        "phone": "+1234567890",
+        "estimatedValue": "0"
+      }
+    },
+    "validation": {
+      "pleaseFixErrors": "Please fix the form errors",
+      "agentNotFound": "Agent not found",
+      "customerAddedSuccess": "Customer added successfully!",
+      "failedToAddCustomer": "Failed to add customer. Please try again."
+    }
+  },
+  "adminViews": {
+    "customerManagement": {
+      "filters": "Filters",
+      "clearAll": "Clear All",
+      "unassigned": "Unassigned",
+      "allCountries": "All Countries",
+      "noCustomersFound": "No customers found with current filters.",
+      "duplicates": "Duplicates",
+      "potentialDuplicatesFound": "Potential Duplicates Found",
+      "email": "Email:",
+      "phone": "Phone:",
+      "validation": {
+        "pleaseSelectAgent": "Please select an agent",
+        "pleaseSelectAtLeastOneLead": "Please select at least one lead",
+        "leadsExportedSuccess": "Leads exported successfully",
+        "failedToExportLeads": "Failed to export leads",
+        "leadsAssignedSuccess": "{{count}} lead(s) assigned successfully",
+        "newCustomerAssignment": "New Customer Assignment",
+        "newCustomersAssigned": "{{count}} new customer(s) have been assigned to you"
+      },
+      "bulkAssign": {
+        "selectAgent": "Select Agent"
+      }
+    },
+    "userManagement": {
+      "editUser": "Edit User",
+      "addNewUser": "Add New User",
+      "updateUser": "Update User",
+      "addUser": "Add User",
+      "deleteConfirm": "Are you sure you want to delete {{userName}}?",
+      "validation": {
+        "nameRequired": "Name is required",
+        "emailRequired": "Email is required",
+        "invalidEmailFormat": "Invalid email format",
+        "passwordRequiredForNew": "Password is required for new users",
+        "passwordsDoNotMatch": "Passwords do not match",
+        "userUpdatedSuccess": "User updated successfully",
+        "userAddedSuccess": "User added successfully",
+        "userDeletedSuccess": "User deleted successfully"
+      },
+      "placeholders": {
+        "fullName": "Full Name",
+        "email": "email@example.com",
+        "officeLocation": "Istanbul",
+        "password": "Password",
+        "confirmPassword": "Confirm Password"
+      }
+    },
+    "statusManagement": {
+      "editStage": "Edit Stage",
+      "addNewStage": "Add New Stage",
+      "updateStage": "Update Stage",
+      "addStage": "Add Stage",
+      "delete": "Delete",
+      "deleteConfirm": "Are you sure you want to delete \"{{stageName}}\"?",
+      "validation": {
+        "stageNameRequired": "Stage name is required",
+        "stageUpdatedSuccess": "Stage updated successfully",
+        "stageAddedSuccess": "Stage added successfully",
+        "stageDeletedSuccess": "Stage deleted successfully"
+      },
+      "placeholders": {
+        "stageName": "e.g., New Lead, Contacted, etc."
+      }
+    },
+    "reports": {
+      "totalRevenue": "Total Revenue",
+      "activeLeads": "Active Leads",
+      "conversionRate": "Conversion Rate",
+      "avgDealSize": "Avg Deal Size",
+      "vsLastPeriod": "vs last period",
+      "stable": "Stable",
+      "pipelineStageDistribution": "Pipeline Stage Distribution",
+      "roiAnalysisBySource": "ROI Analysis by Source",
+      "adSpend": "Ad Spend:",
+      "roi": "ROI:"
+    },
+    "accounting": {
+      "validation": {
+        "pleaseEnterValidAmount": "Please enter a valid amount",
+        "descriptionRequired": "Description is required",
+        "dateRequired": "Date is required",
+        "expenseAddedSuccess": "Expense added successfully",
+        "expensesExportedSuccess": "Expenses exported successfully",
+        "failedToExportExpenses": "Failed to export expenses"
+      },
+      "confirmedExpenditures": "Confirmed expenditures and business costs"
+    }
+  },
+  "agentDashboard": {
+    "thisMonthSales": "This Month Sales",
+    "conversionRate": "Conversion Rate",
+    "avgDealSize": "Avg Deal Size",
+    "activeCustomers": "Active Customers",
+    "monthlyGoal": "Monthly Goal",
+    "setMonthlyGoal": "Set Monthly Goal",
+    "monthlyGoalPlaceholder": "Monthly Goal (€)",
+    "enterMonthlyGoal": "Enter monthly goal",
+    "currentGoal": "Current goal:",
+    "saveGoal": "Save Goal",
+    "cancel": "Cancel",
+    "monthlyGoalUpdatedSuccess": "Monthly goal updated successfully!",
+    "pleaseEnterValidGoalAmount": "Please enter a valid goal amount",
+    "monthlySalesTrend": "Monthly Sales Trend",
+    "stageDistribution": "Stage Distribution",
+    "weeklyPerformance": "Weekly Performance",
+    "todaysTasks": "Today's Tasks",
+    "followUpNeeded": "Follow up needed",
+    "noTasksForToday": "No tasks for today",
+    "followUpRequired": "Follow Up Required",
+    "lastUpdated": "Last updated:",
+    "noFollowUpsNeeded": "No follow-ups needed",
+    "upcomingOperations": "Upcoming Operations",
+    "dateTBD": "Date TBD",
+    "noUpcomingOperations": "No upcoming operations",
+    "pendingPayments": "Pending Payments",
+    "noPendingPayments": "No pending payments",
+    "upcomingAppointments": "Upcoming Appointments",
+    "noAppointmentsScheduled": "No appointments scheduled",
+    "recentlyUpdated": "Recently Updated",
+    "updated": "Updated",
+    "noRecentUpdates": "No recent updates",
+    "recentlyAdded": "Recently Added",
+    "added": "Added",
+    "noNewLeads": "No new leads",
+    "recentInteractions": "Recent Interactions",
+    "noRecentInteractions": "No recent interactions"
+  }
+}
+
